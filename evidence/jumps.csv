@@ -1,0 +1,11 @@
+family,order,labels,partitions,minimum,threshold
+cyclic,6,5,15,2/3,2/3
+cyclic,7,5,140,8/7,2/3
+cyclic,7,6,21,11/14,11/14
+cyclic,8,5,1050,3/4,2/3
+cyclic,8,6,266,1,11/14
+cyclic,8,7,28,3/4,3/4
+dihedral,6,5,15,2/3,2/3
+dihedral,8,5,1050,3/4,2/3
+dihedral,8,6,266,1,11/14
+dihedral,8,7,28,3/4,3/4
